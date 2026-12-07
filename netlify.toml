@@ -1,0 +1,9 @@
+# Study Junction is served by a Netlify Server (netlify/server/index.ts) backed by
+# Netlify Database. Dependencies are installed with npm automatically; the server
+# and database migrations need no separate build step.
+[build]
+  publish = "public"
+
+[build.environment]
+  # Netlify Server requires Node.js 24 or newer.
+  NODE_VERSION = "24"
